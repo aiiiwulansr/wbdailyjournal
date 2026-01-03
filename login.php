@@ -62,7 +62,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
 <div class="card login-card p-4">
     <div class="text-center mb-3">
-        <h5>Welcome to My Daily Journal</h5>
+        <h2>Welcome To My Daily Journal</h2>
     </div>
 
     <?php if ($error): ?>
